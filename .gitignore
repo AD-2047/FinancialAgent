@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+financial_agent_env/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

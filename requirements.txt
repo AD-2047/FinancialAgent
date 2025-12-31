@@ -1,0 +1,17 @@
+langchain_google_genai
+langchain
+langgraph
+pydantic
+fastapi
+uvicorn
+python-dotenv
+streamlit
+langchain-community
+
+# Tools
+yfinance
+tavily-python
+
+# Utilities
+pandas
+requests
